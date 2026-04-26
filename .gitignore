@@ -1,0 +1,36 @@
+# Maven build output
+target/
+*.class
+
+# NetBeans local files
+nbproject/private/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local configuration and secrets
+.env
+*.env
+local.properties
+config.properties
+secrets.properties
+src/main/resources/db.properties
+
+# Runtime-generated app files
+assets/rss/*
+!assets/rss/.gitkeep
+assets/pokemon/*
+!assets/pokemon/.gitkeep
+
+# Exported files
+exports/
